@@ -1,0 +1,273 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Farlink: control another computer by typing its ID</title>
+<meta name="description" content="Farlink is a remote desktop app for Windows and Linux. The other person reads you nine digits and a password; you type them in and see their screen, encrypted end to end.">
+<link rel="canonical" href="https://getfarlink.com/">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://getfarlink.com/">
+<meta property="og:title" content="Farlink: control another computer by typing its ID">
+<meta property="og:description" content="A remote desktop app for Windows and Linux. Nine digits and a password, encrypted end to end, through the Public Server or one you host yourself.">
+<meta property="og:image" content="https://getfarlink.com/og.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="color-scheme" content="light dark">
+<meta name="theme-color" content="#2663d6">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="icon.png">
+<link rel="preload" href="fonts/atkinson-hyperlegible-next.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="style.css">
+<script>document.documentElement.classList.add("js")</script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="top-bar" id="top">
+  <div class="wrap top">
+    <a class="brand" href="#top" aria-label="Farlink, to the top">
+      <img src="favicon.svg" alt="" width="30" height="30">
+      <span>Farlink</span>
+    </a>
+    <nav aria-label="Sections">
+      <a href="#does">What it does</a>
+      <a href="#security">Security</a>
+      <a href="#server">Your own server</a>
+      <a href="#download">Download</a>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+<div class="hero">
+  <div class="wrap hero-grid">
+    <div class="pitch">
+      <h1>Control another computer by typing its ID.</h1>
+      <p class="lead">Farlink is a remote desktop app for Windows and Linux. The person at the other computer reads you nine digits and a password. You type them in and see their screen.</p>
+      <p class="get">
+        <a class="btn btn-light" id="primary-download" href="#download">Download Farlink</a>
+        <span>Version 0.1.0. No account needed.</span>
+      </p>
+    </div>
+
+    <!-- The start of a session, to try. The pictures are screenshots of the
+         app (scripts/website-shots.sh); the two fields are part of this page. -->
+    <div class="demo" id="demo" data-id="112948621" data-password="rktw4u7b">
+      <div class="demo-theirs">
+        <p>The other computer shows</p>
+        <img src="img/id-card.webp" width="428" height="254" alt="Farlink's main window on the other computer. Your ID: 112 948 621. One-time password: rktw 4u7b. Status: Ready.">
+      </div>
+      <form class="demo-yours" id="demo-form" hidden novalidate>
+        <p>You type</p>
+        <label for="demo-id">Remote ID</label>
+        <div class="demo-row">
+          <input id="demo-id" class="app-field id-field" type="text" inputmode="numeric" autocomplete="off" spellcheck="false" maxlength="11" placeholder="123 456 789">
+          <button class="app-btn" type="submit" id="demo-go">Connect</button>
+        </div>
+        <div id="demo-pw-row" hidden>
+          <label for="demo-pw">One-time password</label>
+          <input id="demo-pw" class="app-field" type="text" autocomplete="off" autocapitalize="none" spellcheck="false" maxlength="12">
+        </div>
+        <p class="demo-status" id="demo-status" role="status">Type the ID you see, or press Connect and watch.</p>
+      </form>
+    </div>
+  </div>
+
+  <div class="wrap stage" id="stage">
+    <img class="stage-on" src="img/viewer.webp" width="1180" height="760" alt="Farlink's session window, connected to office-pc: the other computer's Windows 11 desktop with its Start menu open, under a toolbar with View, Send keys, Send file and Disconnect.">
+    <img class="stage-wait" src="img/viewer-password.webp" width="1180" height="760" alt="" aria-hidden="true">
+    <p class="stage-note">This is a demonstration made of screenshots of the app; nothing gets connected. The computers in the pictures were set up for them. The Windows desktop: used with permission from Microsoft.</p>
+  </div>
+</div>
+
+<section class="block" id="start">
+  <div class="wrap cols">
+    <h2>How a session starts</h2>
+    <ol class="steps">
+      <li><strong>Install Farlink on both computers.</strong>It starts with an ID already assigned. There is no account to create and nothing to set up.</li>
+      <li><strong>Get the ID and the password.</strong>The computer you want to reach shows a nine-digit ID and a one-time password, which changes after every session.</li>
+      <li><strong>Type them in.</strong>The other screen opens in a window on yours, with its mouse and keyboard under your control.</li>
+    </ol>
+  </div>
+</section>
+
+<section class="block tint" id="does">
+  <div class="wrap cols">
+    <h2>What it does</h2>
+    <dl class="spec">
+      <dt>Unattended access</dt>
+      <dd>Set a permanent password, keep Farlink running in the background, and reach your own computers when nobody is sitting at them.</dd>
+      <dt>Clipboard and files</dt>
+      <dd>Copy text on one computer and paste it on the other. Send files with a button, or drop them onto the window.</dd>
+      <dt>A picture that fits the connection</dt>
+      <dd>A short speed test at the start of every session sets the picture quality, and it keeps adjusting while you work. Text always ends up pixel-exact.</dd>
+      <dt>Direct when it can be</dt>
+      <dd>Computers on the same network talk straight to each other. Everywhere else the session is relayed, so there are no ports to open.</dd>
+      <dt>Every monitor, any size</dt>
+      <dd>Switch between the other computer's monitors, go full screen, fit the window or see original size, watch without touching, send Ctrl+Alt+Del.</dd>
+      <dt>The controlled side stays in charge</dt>
+      <dd>A window on the controlled computer says who is connected and has a Disconnect button. Input, clipboard and file transfer each have an off switch.</dd>
+      <dt>An ID that stays</dt>
+      <dd>A computer keeps its ID when Farlink is reinstalled, so the number you wrote down keeps working.</dd>
+      <dt>Windows admin prompts (beta)</dt>
+      <dd>On Windows a helper service lets a session continue through administrator prompts and the lock screen, where ordinary apps are shut out.</dd>
+    </dl>
+  </div>
+</section>
+
+<section class="block" id="look">
+  <div class="wrap">
+    <h2>The app</h2>
+    <div class="shots">
+      <figure class="shot-main">
+        <img src="img/main.webp" width="900" height="600" loading="lazy" alt="Farlink's main window. Left: this computer's ID, one-time password and unattended access. Right: a field for a remote ID and a list of recent computers.">
+        <figcaption>The main window: your ID and one-time password on the left, the computers you connect to on the right.</figcaption>
+      </figure>
+      <figure>
+        <img src="img/view-menu.webp" width="1180" height="760" loading="lazy" alt="The View menu of a session: fit to window, full screen, view only, and picture quality with the measured connection speed under Automatic.">
+        <figcaption>The View menu, with what the speed test measured.</figcaption>
+      </figure>
+      <figure>
+        <img src="img/banner.webp" width="440" height="190" loading="lazy" alt="A small window saying This computer is being controlled, naming the connected computer and its address, with a Disconnect button.">
+        <figcaption>What the controlled computer shows during a session.</figcaption>
+      </figure>
+    </div>
+  </div>
+</section>
+
+<section class="block tint" id="security">
+  <div class="wrap cols">
+    <h2>What the server can and cannot see</h2>
+    <div>
+      <p class="intro">Encryption runs between the two computers, whether a session is direct or relayed. The server only introduces them and passes sealed data along.</p>
+      <div class="sees">
+        <div>
+          <h3>The server sees</h3>
+          <ul>
+            <li>each computer's ID, name and operating system</li>
+            <li>the address it connects from</li>
+            <li>hashed hardware identifiers, so an ID survives a reinstall</li>
+            <li>who connected to whom, and when</li>
+          </ul>
+        </div>
+        <div>
+          <h3>The server never sees</h3>
+          <ul>
+            <li>passwords</li>
+            <li>the screen</li>
+            <li>keystrokes and mouse movements</li>
+            <li>the clipboard</li>
+            <li>files you send</li>
+          </ul>
+        </div>
+      </div>
+      <dl class="spec">
+        <dt>Encrypted end to end</dt>
+        <dd>Every session uses the Noise protocol with X25519 and ChaCha20-Poly1305.</dd>
+        <dt>Passwords are never sent</dt>
+        <dd>Both sides prove they know the password with SPAKE2, a password-authenticated key exchange. Nobody in between, the server included, can test guesses.</dd>
+        <dt>Guessing gets locked out</dt>
+        <dd>Three tries per connection. Five wrong passwords in a row lock the computer for 30 seconds, doubling each time up to an hour.</dd>
+        <dt>A swapped computer is noticed</dt>
+        <dd>Farlink remembers the key of every computer you have connected to and asks before continuing if it ever changes.</dd>
+      </dl>
+      <p class="caveat">Two things to keep in mind. A permanent password is as powerful as sitting at the keyboard, so make it long and use it nowhere else. And Farlink is a young project that has not yet had an outside security review.</p>
+    </div>
+  </div>
+</section>
+
+<section class="block" id="server">
+  <div class="wrap cols">
+    <h2>Run the server yourself</h2>
+    <div>
+      <p class="intro">Farlink uses the Public Server out of the box. If you would rather depend on nobody, the server is one small program with nothing to install around it. A small VPS is plenty: it only forwards encrypted data, and only for sessions that could not connect directly.</p>
+      <div class="term">
+        <pre id="server-cmd"><code>curl -fLO https://getfarlink.com/download/farlink-server-linux-x86_64
+chmod +x farlink-server-linux-x86_64
+./farlink-server-linux-x86_64</code></pre>
+        <button type="button" class="copy" data-copy="server-cmd">Copy</button>
+      </div>
+      <p>It prints its key when it starts and listens on TCP port 47815. In the app, open Settings, then Server, choose "My own server" and enter the address and that key on both computers.</p>
+      <p>Its admin panel lists every registered computer, lets you ban or block a computer or everything behind an address, end sessions that run through the relay, and decide which app versions may connect.</p>
+    </div>
+  </div>
+</section>
+
+<section class="block tint" id="download">
+  <div class="wrap cols">
+    <h2>Download</h2>
+    <div>
+      <p class="intro">Version 0.1.0, build <code>0.1.0+2026.11.29</code>.</p>
+      <table class="files">
+        <thead><tr><th>For</th><th>File, with its SHA-256 checksum</th><th>Size</th></tr></thead>
+        <tbody>
+          <tr id="dl-windows">
+            <td>Windows 10 and 11</td>
+            <td><a href="download/farlink-setup.exe" download>farlink-setup.exe</a><span class="sum">2589a74e8cf018e11775bd78ad648e6d<wbr>fb9d0a13cf9c0ff341cf2f640922d0a0</span></td>
+            <td>5.2 MB</td>
+          </tr>
+          <tr id="dl-linux">
+            <td>Linux, x86-64</td>
+            <td><a href="download/farlink-linux-x86_64.tar.gz" download>farlink-linux-x86_64.tar.gz</a><span class="sum">9d557f7c7553ceae9f99444f753f53b1<wbr>e8e3d6e5c4eb72c7ef38348f9ce4bd3b</span></td>
+            <td>8.9 MB</td>
+          </tr>
+          <tr>
+            <td>Server, Linux</td>
+            <td><a href="download/farlink-server-linux-x86_64" download>farlink-server-linux-x86_64</a><span class="sum">e23688034a24b195e287c116810f4e83<wbr>9ca9f93debf2f551b8f6ebd9a88a0987</span></td>
+            <td>2.3 MB</td>
+          </tr>
+          <tr>
+            <td>Server, Windows</td>
+            <td><a href="download/farlink-server-windows-x86_64.exe" download>farlink-server-windows-x86_64.exe</a><span class="sum">7adbd69b239b7bc894ddff84fed8da69<wbr>3a94fe9844897d9f617451cb7c897c52</span></td>
+            <td>2.5 MB</td>
+          </tr>
+        </tbody>
+      </table>
+      <ul class="notes">
+        <li><strong>Windows:</strong> the installer is not code-signed yet, so Windows warns about an unknown publisher. Compare the checksum (<code>certutil -hashfile farlink-setup.exe SHA256</code>), then choose "More info" and "Run anyway". It installs for your user account and asks for permission once, for the helper that handles admin prompts.</li>
+        <li><strong>Linux:</strong> Wayland or X11, glibc 2.44 or newer. Unpack the archive and run <code>./install.sh</code>; it needs no root and adds Farlink to your application menu.</li>
+        <li><strong>macOS:</strong> there is no download yet.</li>
+        <li>All checksums are in <a href="download/SHA256SUMS">SHA256SUMS</a>.</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section class="block" id="faq">
+  <div class="wrap cols">
+    <h2>Questions</h2>
+    <div class="faq">
+      <details>
+        <summary>Do I need to open ports or change my router?</summary>
+        <p>No. Both computers connect outwards to the server, which introduces them to each other. If they cannot reach each other directly, the session is relayed through it.</p>
+      </details>
+      <details>
+        <summary>Can somebody connect without me noticing?</summary>
+        <p>Nobody gets in without one of your passwords, and a window on the controlled computer shows who is connected for as long as the session lasts. Closing it ends the session. You can also require a click on "Allow" before any session starts.</p>
+      </details>
+      <details>
+        <summary>Do both computers need the same version?</summary>
+        <p>Keep both on the current version. If they are too far apart to work together, Farlink says so and asks you to update both sides.</p>
+      </details>
+      <details>
+        <summary>Does it work on Wayland?</summary>
+        <p>Yes, on desktops with the remote desktop portal, such as KDE Plasma and GNOME. The desktop asks for permission to share the screen; tick "remember" and it will not ask again.</p>
+      </details>
+      <details>
+        <summary>Is there an app for phones, or for macOS?</summary>
+        <p>Not at the moment. Farlink runs on Windows and Linux.</p>
+      </details>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer class="wrap foot">
+  <a class="brand" href="#top"><img src="favicon.svg" alt="" width="24" height="24"><span>Farlink</span></a>
+  <p>Released under the MIT License. This site sets no cookies and loads nothing from other sites.</p>
+</footer>
+
+<script src="site.js" defer></script>
+</body>
+</html>
