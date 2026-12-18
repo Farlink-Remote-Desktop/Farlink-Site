@@ -85,7 +85,7 @@ p, dd, li { text-wrap: pretty; }
 /* --- the demo ---------------------------------------------------------------- */
 .demo { background: var(--slate); color: var(--slate-text); border-radius: 14px; padding: 22px 24px 24px; box-shadow: 0 30px 60px -28px rgb(4 16 48 / .7); font-size: 1rem; }
 .demo-theirs > p, .demo-yours > p { color: var(--slate-soft); font-size: .95rem; margin-bottom: 10px; }
-.demo-theirs img { width: min(100%, 360px); border-radius: 9px; border: 1px solid var(--slate-edge); }
+.demo-theirs img { width: min(100%, 374px); border-radius: 9px; border: 1px solid var(--slate-edge); }
 .demo-yours { margin-top: 22px; padding-top: 20px; border-top: 1px solid var(--slate-edge); }
 .demo label { display: block; font-size: .95rem; margin-bottom: 6px; }
 .demo-row { display: flex; gap: 10px; }
