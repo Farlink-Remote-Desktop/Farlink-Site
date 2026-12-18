@@ -4,13 +4,13 @@
   // --- offer the right download first ------------------------------------
   var ua = navigator.userAgent || "";
   var mobile = /Android|iPhone|iPad|iPod/i.test(ua);
-  var os = mobile ? null : /Windows/i.test(ua) ? "windows" : /Linux|X11/i.test(ua) ? "linux" : null;
+  var os = mobile ? null : /Windows/i.test(ua) ? "windows" : /Macintosh|Mac OS X/i.test(ua) ? "macos" : /Linux|X11/i.test(ua) ? "linux" : null;
   var row = os && document.getElementById("dl-" + os);
   var primary = document.getElementById("primary-download");
   if (row && primary) {
     primary.href = row.querySelector("a").getAttribute("href");
     primary.setAttribute("download", "");
-    primary.textContent = "Download for " + (os === "windows" ? "Windows" : "Linux");
+    primary.textContent = "Download for " + (os === "windows" ? "Windows" : os === "macos" ? "Mac (Apple silicon)" : "Linux");
     row.classList.add("yours");
   }
 

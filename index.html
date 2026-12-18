@@ -4,12 +4,12 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Farlink: control another computer by typing its ID</title>
-<meta name="description" content="Farlink is a remote desktop app for Windows and Linux. The other person reads you nine digits and a password; you type them in and see their screen, encrypted end to end.">
+<meta name="description" content="Farlink is a remote desktop app for Windows, macOS and Linux. The other person reads you nine digits and a password; you type them in and see their screen, encrypted end to end.">
 <link rel="canonical" href="https://getfarlink.com/">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://getfarlink.com/">
 <meta property="og:title" content="Farlink: control another computer by typing its ID">
-<meta property="og:description" content="A remote desktop app for Windows and Linux. Nine digits and a password, encrypted end to end, through the Public Server or one you host yourself.">
+<meta property="og:description" content="A remote desktop app for Windows, macOS and Linux. Nine digits and a password, encrypted end to end, through the Public Server or one you host yourself.">
 <meta property="og:image" content="https://getfarlink.com/og.png">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="color-scheme" content="light dark">
@@ -43,7 +43,7 @@
   <div class="wrap hero-grid">
     <div class="pitch">
       <h1>Control another computer by typing its ID.</h1>
-      <p class="lead">Farlink is a remote desktop app for Windows and Linux. The person at the other computer reads you nine digits and a password. You type them in and see their screen.</p>
+      <p class="lead">Farlink is a remote desktop app for Windows, macOS and Linux. The person at the other computer reads you nine digits and a password. You type them in and see their screen.</p>
       <p class="get">
         <a class="btn btn-light" id="primary-download" href="#download">Download Farlink</a>
         <span>Version 0.1.0. No account needed.</span>
@@ -197,36 +197,46 @@ chmod +x farlink-server-linux-x86_64
   <div class="wrap cols">
     <h2>Download</h2>
     <div>
-      <p class="intro">Version 0.1.0, build <code>0.1.0+2026.11.29</code>.</p>
+      <p class="intro">Version 0.1.0, build <code>0.1.0+b4135e0</code>.</p>
       <table class="files">
         <thead><tr><th>For</th><th>File, with its SHA-256 checksum</th><th>Size</th></tr></thead>
         <tbody>
           <tr id="dl-windows">
             <td>Windows 10 and 11</td>
-            <td><a href="download/farlink-setup.exe" download>farlink-setup.exe</a><span class="sum">2589a74e8cf018e11775bd78ad648e6d<wbr>fb9d0a13cf9c0ff341cf2f640922d0a0</span></td>
-            <td>5.2 MB</td>
+            <td><a href="download/farlink-setup.exe" download>farlink-setup.exe</a><span class="sum">d80dde6e4a73baf71ca03e4b81793fd2<wbr>2939bd94da0a8d4779caa2e5500cb1ac</span></td>
+            <td>5.1 MB</td>
           </tr>
           <tr id="dl-linux">
             <td>Linux, x86-64</td>
-            <td><a href="download/farlink-linux-x86_64.tar.gz" download>farlink-linux-x86_64.tar.gz</a><span class="sum">9d557f7c7553ceae9f99444f753f53b1<wbr>e8e3d6e5c4eb72c7ef38348f9ce4bd3b</span></td>
-            <td>8.9 MB</td>
+            <td><a href="download/farlink-linux-x86_64.tar.gz" download>farlink-linux-x86_64.tar.gz</a><span class="sum">497a75b455c3908863e7176364c77720<wbr>ebee6b7d9e856d8eb1c41f24bfa8194e</span></td>
+            <td>10 MB</td>
+          </tr>
+          <tr id="dl-macos">
+            <td>Mac, Apple silicon (M1 and later)</td>
+            <td><a href="download/farlink-macos-arm64.zip" download>farlink-macos-arm64.zip</a><span class="sum">e0b4c063670a7ae02ce07b1bad7273c5<wbr>edc375390a009e994be682e2dbd2cb8c</span></td>
+            <td>6.5 MB</td>
+          </tr>
+          <tr id="dl-macos-intel">
+            <td>Mac, Intel</td>
+            <td><a href="download/farlink-macos-x86_64.zip" download>farlink-macos-x86_64.zip</a><span class="sum">2273de355d203d88a55b12d1670a9484<wbr>53731895231f5e1d5d0dc374e5822c86</span></td>
+            <td>7.2 MB</td>
           </tr>
           <tr>
             <td>Server, Linux</td>
-            <td><a href="download/farlink-server-linux-x86_64" download>farlink-server-linux-x86_64</a><span class="sum">e23688034a24b195e287c116810f4e83<wbr>9ca9f93debf2f551b8f6ebd9a88a0987</span></td>
-            <td>2.3 MB</td>
+            <td><a href="download/farlink-server-linux-x86_64" download>farlink-server-linux-x86_64</a><span class="sum">51268eeb1a1aedb7b770c8877c3707f4<wbr>fc1f74a294c3d657422883f5004ccac0</span></td>
+            <td>2.5 MB</td>
           </tr>
           <tr>
             <td>Server, Windows</td>
-            <td><a href="download/farlink-server-windows-x86_64.exe" download>farlink-server-windows-x86_64.exe</a><span class="sum">7adbd69b239b7bc894ddff84fed8da69<wbr>3a94fe9844897d9f617451cb7c897c52</span></td>
-            <td>2.5 MB</td>
+            <td><a href="download/farlink-server-windows-x86_64.exe" download>farlink-server-windows-x86_64.exe</a><span class="sum">612c29dbb774e11ae28517a26f17d19b<wbr>6b7e14595ad63c9da5579f2636c34337</span></td>
+            <td>2.6 MB</td>
           </tr>
         </tbody>
       </table>
       <ul class="notes">
         <li><strong>Windows:</strong> the installer is not code-signed yet, so Windows warns about an unknown publisher. Compare the checksum (<code>certutil -hashfile farlink-setup.exe SHA256</code>), then choose "More info" and "Run anyway". It installs for your user account and asks for permission once, for the helper that handles admin prompts.</li>
-        <li><strong>Linux:</strong> Wayland or X11, glibc 2.44 or newer. Unpack the archive and run <code>./install.sh</code>; it needs no root and adds Farlink to your application menu.</li>
-        <li><strong>macOS:</strong> there is no download yet.</li>
+        <li><strong>Linux:</strong> Wayland or X11, glibc 2.39 or newer. Unpack the archive and run <code>./install.sh</code>; it needs no root and adds Farlink to your application menu.</li>
+        <li><strong>macOS:</strong> 12.3 or newer. Unzip, drag <code>Farlink.app</code> to Applications and open it with a right-click and "Open": the app is not notarised, so macOS asks once. Then allow <em>Screen Recording</em> and <em>Accessibility</em> in System Settings, Privacy &amp; Security. Not sure which Mac you have? Apple menu, About This Mac: "Chip" means Apple silicon, "Processor" means Intel.</li>
         <li>All checksums are in <a href="download/SHA256SUMS">SHA256SUMS</a>.</li>
       </ul>
     </div>
@@ -254,8 +264,8 @@ chmod +x farlink-server-linux-x86_64
         <p>Yes, on desktops with the remote desktop portal, such as KDE Plasma and GNOME. The desktop asks for permission to share the screen; tick "remember" and it will not ask again.</p>
       </details>
       <details>
-        <summary>Is there an app for phones, or for macOS?</summary>
-        <p>Not at the moment. Farlink runs on Windows and Linux.</p>
+        <summary>Is there an app for phones?</summary>
+        <p>Not at the moment. Farlink runs on Windows, macOS and Linux.</p>
       </details>
     </div>
   </div>
