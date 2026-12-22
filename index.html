@@ -235,7 +235,7 @@ chmod +x farlink-server-linux-x86_64
       </table>
       <ul class="notes">
         <li><strong>Windows:</strong> the installer is not code-signed yet, so Windows warns about an unknown publisher. Compare the checksum (<code>certutil -hashfile farlink-setup.exe SHA256</code>), then choose "More info" and "Run anyway". It installs for your user account and asks for permission once, for the helper that handles admin prompts.</li>
-        <li><strong>Linux:</strong> Wayland or X11, glibc 2.39 or newer. Unpack the archive and run <code>./install.sh</code>; it needs no root and adds Farlink to your application menu.</li>
+        <li><strong>Linux:</strong> Wayland or X11, glibc 2.35 or newer. Unpack the archive and run <code>./install.sh</code>; it needs no root and adds Farlink to your application menu.</li>
         <li><strong>macOS:</strong> 12.3 or newer. Unzip, drag <code>Farlink.app</code> to Applications and open it with a right-click and "Open": the app is not notarised, so macOS asks once. Then allow <em>Screen Recording</em> and <em>Accessibility</em> in System Settings, Privacy &amp; Security. Not sure which Mac you have? Apple menu, About This Mac: "Chip" means Apple silicon, "Processor" means Intel.</li>
         <li>All checksums are in <a href="download/SHA256SUMS">SHA256SUMS</a>.</li>
       </ul>
