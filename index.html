@@ -33,6 +33,7 @@
       <a href="#does">What it does</a>
       <a href="#security">Security</a>
       <a href="#server">Your own server</a>
+      <a href="https://ko-fi.com/berndthedev">Donate</a>
       <a href="#download">Download</a>
     </nav>
   </div>
@@ -197,38 +198,38 @@ chmod +x farlink-server-linux-x86_64
   <div class="wrap cols">
     <h2>Download</h2>
     <div>
-      <p class="intro">Version 0.1.0, build <code>0.1.0+3c98ea6</code>.</p>
+      <p class="intro">Version 0.1.0, build <code>0.1.0+96871a9</code>.</p>
       <table class="files">
         <thead><tr><th>For</th><th>File, with its SHA-256 checksum</th><th>Size</th></tr></thead>
         <tbody>
           <tr id="dl-windows">
             <td>Windows 10 and 11</td>
-            <td><a href="download/farlink-setup.exe" download>farlink-setup.exe</a><span class="sum">92b2a15d6389f38830628677632fdb2f<wbr>462283675fc515ec937a039dd55b0a58</span></td>
-            <td>5.1 MB</td>
+            <td><a href="download/farlink-setup.exe" download>farlink-setup.exe</a><span class="sum">5b9213054b3c4fccfa7a917a12cefaf6<wbr>b17c0d567abaed5d8cb7556b1fd6dc7d</span></td>
+            <td>5.9 MB</td>
           </tr>
           <tr id="dl-linux">
             <td>Linux, x86-64</td>
-            <td><a href="download/farlink-linux-x86_64.tar.gz" download>farlink-linux-x86_64.tar.gz</a><span class="sum">53b4199d6f38deeb140220751f477c24<wbr>88530c1b9c55169a15372e8a9c734cba</span></td>
-            <td>10 MB</td>
+            <td><a href="download/farlink-linux-x86_64.tar.gz" download>farlink-linux-x86_64.tar.gz</a><span class="sum">df429edab690363dad6b4a59111e20f2<wbr>85d0624675090f4c3cde5d044c27af70</span></td>
+            <td>11 MB</td>
           </tr>
           <tr id="dl-macos">
             <td>Mac, Apple silicon (M1 and later)</td>
-            <td><a href="download/farlink-macos-arm64.zip" download>farlink-macos-arm64.zip</a><span class="sum">7c779c6f8d0e33cd69533e7ebff4a39c<wbr>d5570594aef5f16c14700fcc4b5d8e9b</span></td>
-            <td>6.5 MB</td>
+            <td><a href="download/farlink-macos-arm64.zip" download>farlink-macos-arm64.zip</a><span class="sum">c69cdcc73ac26902441254495ca88fe7<wbr>d5f068e0f301ec26fb642e47bd3b19a5</span></td>
+            <td>7.4 MB</td>
           </tr>
           <tr id="dl-macos-intel">
             <td>Mac, Intel</td>
-            <td><a href="download/farlink-macos-x86_64.zip" download>farlink-macos-x86_64.zip</a><span class="sum">ac3750c80c42e0844384cebdc5aeba6d<wbr>308061b32c5c25917d9028367446bc57</span></td>
-            <td>7.2 MB</td>
+            <td><a href="download/farlink-macos-x86_64.zip" download>farlink-macos-x86_64.zip</a><span class="sum">913b1f1ba44d83dcf57e9f4cae41ed67<wbr>2173b000bf6119142a4cfa409ef596e6</span></td>
+            <td>8.2 MB</td>
           </tr>
           <tr>
             <td>Server, Linux</td>
-            <td><a href="download/farlink-server-linux-x86_64" download>farlink-server-linux-x86_64</a><span class="sum">721a2ada47eaad25fc9f98c3d24590a9<wbr>a8a1af7638a636aeaca279a000886a17</span></td>
+            <td><a href="download/farlink-server-linux-x86_64" download>farlink-server-linux-x86_64</a><span class="sum">73b0355aead8b57324f7ae5b73b288f6<wbr>8a5f1bd4afd06778cf8069b31c1abb10</span></td>
             <td>2.5 MB</td>
           </tr>
           <tr>
             <td>Server, Windows</td>
-            <td><a href="download/farlink-server-windows-x86_64.exe" download>farlink-server-windows-x86_64.exe</a><span class="sum">e51f3b731ecb63b8e1e21bbc6a40df67<wbr>e87d04de7e5c80c3d2994fa31c87f1ab</span></td>
+            <td><a href="download/farlink-server-windows-x86_64.exe" download>farlink-server-windows-x86_64.exe</a><span class="sum">842408b691a689d34a332ea87a541818<wbr>3c27b046f5ea9781c19b13d5073f0fd2</span></td>
             <td>2.6 MB</td>
           </tr>
         </tbody>
@@ -237,7 +238,7 @@ chmod +x farlink-server-linux-x86_64
         <li><strong>Windows:</strong> the installer is not code-signed yet, so Windows warns about an unknown publisher. Compare the checksum (<code>certutil -hashfile farlink-setup.exe SHA256</code>), then choose "More info" and "Run anyway". It installs for your user account and asks for permission once, for the helper that handles admin prompts.</li>
         <li><strong>Linux:</strong> Wayland or X11, glibc 2.35 or newer. Unpack the archive and run <code>./install.sh</code>; it needs no root and adds Farlink to your application menu.</li>
         <li><strong>macOS:</strong> 12.3 or newer. Unzip, drag <code>Farlink.app</code> to Applications and open it with a right-click and "Open": the app is not notarised, so macOS asks once. Then allow <em>Screen Recording</em> and <em>Accessibility</em> in System Settings, Privacy &amp; Security. Not sure which Mac you have? Apple menu, About This Mac: "Chip" means Apple silicon, "Processor" means Intel.</li>
-        <li>All checksums are in <a href="download/SHA256SUMS">SHA256SUMS</a>.</li>
+        <li>All checksums are in <a href="download/SHA256SUMS">SHA256SUMS</a>, signed as <a href="download/SHA256SUMS.minisig">SHA256SUMS.minisig</a> (key: <a href="download/farlink-release.pub">farlink-release.pub</a>).</li>
       </ul>
     </div>
   </div>
@@ -275,6 +276,7 @@ chmod +x farlink-server-linux-x86_64
 
 <footer class="wrap foot">
   <a class="brand" href="#top"><img src="favicon.svg" alt="" width="24" height="24"><span>Farlink</span></a>
+  <p>Farlink is free. If it helps you, you can <a href="https://ko-fi.com/berndthedev">donate on Ko-fi</a>.</p>
   <p>Released under the MIT License. This site sets no cookies and loads nothing from other sites.</p>
 </footer>
 
