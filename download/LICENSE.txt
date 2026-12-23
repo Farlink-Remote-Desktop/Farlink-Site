@@ -1,0 +1,40 @@
+Farlink License
+
+Copyright (c) 2026 Farlink. All rights reserved.
+
+"Farlink" means the Farlink app, the Farlink server and everything delivered
+with them, except the third-party parts named below.
+
+1. What you may do. You may install and use Farlink free of charge, on as many
+   of your own devices as you like, for personal, non-commercial purposes. That
+   includes helping family and friends with their computers.
+
+2. Work use. Use by or for a company, public body, school, association or other
+   organisation, and any use in the course of paid work, needs a Farlink Work
+   key. The organisation named in a valid key may install and use Farlink,
+   including the Farlink server, for its own work, for as long as the key is
+   valid and for no more computers than the key allows. The people it connects
+   to for that work may use Farlink for those connections.
+
+3. What you may not do. You may not sell, rent, sublicense or redistribute
+   Farlink, change it or make other works from it, or reverse engineer,
+   decompile or disassemble it, except where the law gives you that right
+   regardless of this license. You may not use Farlink to access a computer
+   without the permission of the person entitled to give it.
+
+4. Ownership. Farlink is licensed, not sold. All rights that are not expressly
+   granted here are reserved.
+
+5. End. This license ends if you break its terms. You must then stop using
+   Farlink and delete your copies.
+
+6. Third-party parts. Farlink contains software by others under their own
+   licenses, listed in THIRD-PARTY.txt. Nothing here limits the rights those
+   licenses give you.
+
+7. Earlier versions. Copies that were delivered with a different license keep
+   that license.
+
+8. No warranty. As far as the law allows, Farlink is provided "as is", without
+   warranty of any kind, and its authors are not liable for damages arising
+   from its use. Liability that cannot be excluded by law is not affected.

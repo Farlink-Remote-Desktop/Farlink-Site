@@ -14,13 +14,26 @@
     row.classList.add("yours");
   }
 
+  // --- say thank you when a download starts (once per visit of the page) ----
+  // The click is left alone, so the download runs behind the message. The
+  // browser moves the focus into the dialog and back to the link afterwards.
+  var thanks = document.getElementById("thanks");
+  var thanked = false;
+  document.addEventListener("click", function (e) {
+    if (thanked || !thanks.showModal || !e.target.closest("a[download]")) return;
+    thanked = true;
+    thanks.showModal();
+  });
+
   // --- copy buttons --------------------------------------------------------
   document.querySelectorAll("button.copy").forEach(function (b) {
     if (!navigator.clipboard) { b.hidden = true; return; }
     b.addEventListener("click", function () {
       navigator.clipboard.writeText(document.getElementById(b.dataset.copy).innerText.trim()).then(function () {
-        b.textContent = "Copied";
-        setTimeout(function () { b.textContent = "Copy"; }, 1400);
+        var said = b.nextElementSibling;
+        b.firstChild.data = "Copied";
+        said.textContent = "Copied";
+        setTimeout(function () { b.firstChild.data = "Copy"; said.textContent = ""; }, 1400);
       });
     });
   });
