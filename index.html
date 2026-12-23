@@ -49,7 +49,7 @@
       <p class="get">
         <a class="btn btn-light" id="primary-download" href="#download">Download Farlink</a>
         <a class="btn btn-line" href="https://ko-fi.com/berndthedev">Donate</a>
-        <span>Version 0.1.1. No account needed.</span>
+        <span>Version 0.1.2. No account needed.</span>
       </p>
     </div>
 
@@ -101,7 +101,11 @@
       <dt>Unattended access</dt>
       <dd>Set a permanent password, keep Farlink running in the background, and reach your own computers when nobody is sitting at them.</dd>
       <dt>Clipboard and files</dt>
-      <dd>Copy text on one computer and paste it on the other. Send files with a button, or drop them onto the window.</dd>
+      <dd>Copy text on one computer and paste it on the other. Send files with a button, or drop them onto the window. To get files back, choose them on the other screen.</dd>
+      <dt>Chat</dt>
+      <dd>Write to the person at the other computer while you are connected. Messages are not saved.</dd>
+      <dt>Restart and reconnect</dt>
+      <dd>Restart your own computer from afar and Farlink connects again when it's back. If it asks for a password when it starts, someone has to sign in there first. Not on Mac yet.</dd>
       <dt>A picture that fits the connection</dt>
       <dd>A short speed test at the start of every session sets the picture quality, and it keeps adjusting while you work. Text always ends up pixel-exact.</dd>
       <dt>Direct when it can be</dt>
@@ -160,7 +164,7 @@
             <li>the screen</li>
             <li>keystrokes and mouse movements</li>
             <li>the clipboard</li>
-            <li>files you send</li>
+            <li>files and chat messages</li>
           </ul>
         </div>
       </div>
@@ -201,39 +205,39 @@ chmod +x farlink-server-linux-x86_64
   <div class="wrap cols">
     <h2>Download</h2>
     <div>
-      <p class="intro">Version 0.1.1, build <code>0.1.1+cdd3e43</code>.</p>
+      <p class="intro">Version 0.1.2, build <code>0.1.2+2bc9227</code>.</p>
       <p class="donate"><span>Free for personal use. For your job, see <a href="#work">Farlink Work</a>.</span> <a class="btn btn-line" href="https://ko-fi.com/berndthedev">Donate on Ko-fi</a></p>
       <table class="files" role="table" aria-label="Downloads">
         <thead role="rowgroup"><tr role="row"><th scope="col" role="columnheader">For</th><th scope="col" role="columnheader">File, with its SHA-256 checksum</th><th scope="col" role="columnheader">Size</th></tr></thead>
         <tbody role="rowgroup">
           <tr role="row" id="dl-windows">
             <th scope="row" role="rowheader">Windows 10 and 11</th>
-            <td role="cell"><a href="download/farlink-setup.exe" download>farlink-setup.exe</a><span class="sum"><span class="spoken">SHA-256 checksum: </span>692c1769c2e346c3fbbfa527e4c322de<wbr>660d281e260113d50e4f63915c6d1352</span></td>
-            <td role="cell">6.0 MB</td>
+            <td role="cell"><a href="download/farlink-setup.exe" download>farlink-setup.exe</a><span class="sum"><span class="spoken">SHA-256 checksum: </span>96b4489d6af4a259d546154a65cceb89<wbr>d606656063c856fad6bf76050b64f312</span></td>
+            <td role="cell">6.1 MB</td>
           </tr>
           <tr role="row" id="dl-linux">
             <th scope="row" role="rowheader">Linux, x86-64</th>
-            <td role="cell"><a href="download/farlink-linux-x86_64.tar.gz" download>farlink-linux-x86_64.tar.gz</a><span class="sum"><span class="spoken">SHA-256 checksum: </span>c36b0e53d02aa4fb99cdb4aff4f0d8d5<wbr>ab1418c6d05d8788e436ae8e104d37cf</span></td>
+            <td role="cell"><a href="download/farlink-linux-x86_64.tar.gz" download>farlink-linux-x86_64.tar.gz</a><span class="sum"><span class="spoken">SHA-256 checksum: </span>dc3f62337c06c749c73d31f0f62554c2<wbr>65ed66a0b043cefb016d4b3040b14f59</span></td>
             <td role="cell">12 MB</td>
           </tr>
           <tr role="row" id="dl-macos">
             <th scope="row" role="rowheader">Mac, Apple silicon (M1 and later)</th>
-            <td role="cell"><a href="download/farlink-macos-arm64.zip" download>farlink-macos-arm64.zip</a><span class="sum"><span class="spoken">SHA-256 checksum: </span>88da990ff68974459371136c2d94a121<wbr>50c016551d58651dd081744294a88cf1</span></td>
-            <td role="cell">7.9 MB</td>
+            <td role="cell"><a href="download/farlink-macos-arm64.zip" download>farlink-macos-arm64.zip</a><span class="sum"><span class="spoken">SHA-256 checksum: </span>bc57b3efa2432de811fad917f69bc606<wbr>f2c9a3d40e09ee2804471e9bee4da867</span></td>
+            <td role="cell">8.0 MB</td>
           </tr>
           <tr role="row" id="dl-macos-intel">
             <th scope="row" role="rowheader">Mac, Intel</th>
-            <td role="cell"><a href="download/farlink-macos-x86_64.zip" download>farlink-macos-x86_64.zip</a><span class="sum"><span class="spoken">SHA-256 checksum: </span>21ce540ba56c08e2231e4b293fec3f2d<wbr>b641d314f4a78228cd1f48c179a1e36a</span></td>
-            <td role="cell">8.8 MB</td>
+            <td role="cell"><a href="download/farlink-macos-x86_64.zip" download>farlink-macos-x86_64.zip</a><span class="sum"><span class="spoken">SHA-256 checksum: </span>bc1340b50eabcee0e39c721a7f7da425<wbr>d0f9811b9616c6e32b97fe15f5a6ad36</span></td>
+            <td role="cell">8.9 MB</td>
           </tr>
           <tr role="row">
             <th scope="row" role="rowheader">Server, Linux</th>
-            <td role="cell"><a href="download/farlink-server-linux-x86_64" download>farlink-server-linux-x86_64</a><span class="sum"><span class="spoken">SHA-256 checksum: </span>93b394458624935afe69f80c1d94929d<wbr>a3c5ed9d8b4d9c7daef798ff8f3a1d39</span></td>
+            <td role="cell"><a href="download/farlink-server-linux-x86_64" download>farlink-server-linux-x86_64</a><span class="sum"><span class="spoken">SHA-256 checksum: </span>10ed0f22acbd0848bedea831e60813da<wbr>89d6bf921a7e575be95c5e25c0f03683</span></td>
             <td role="cell">2.9 MB</td>
           </tr>
           <tr role="row">
             <th scope="row" role="rowheader">Server, Windows</th>
-            <td role="cell"><a href="download/farlink-server-windows-x86_64.exe" download>farlink-server-windows-x86_64.exe</a><span class="sum"><span class="spoken">SHA-256 checksum: </span>3d2c6b415a37178001adf1392ef815da<wbr>cede9a6fd2218d500fb86029ffa9decf</span></td>
+            <td role="cell"><a href="download/farlink-server-windows-x86_64.exe" download>farlink-server-windows-x86_64.exe</a><span class="sum"><span class="spoken">SHA-256 checksum: </span>c5e1e0d57c3574b1f612d1f56373bbf8<wbr>0700877f44e8b4d31cf264989cb2a606</span></td>
             <td role="cell">3.1 MB</td>
           </tr>
         </tbody>
@@ -261,7 +265,7 @@ chmod +x farlink-server-linux-x86_64
         <dt>Company-wide settings</dt>
         <dd>Set Farlink's options once for your computers, such as switching file transfer off. People using them cannot change those options in the app.</dd>
         <dt>Connection log</dt>
-        <dd>Each computer records who connected, when, and which files they sent. Save it as a table for a spreadsheet.</dd>
+        <dd>Each computer records who connected, when, and which files were transferred. Save it as a table for a spreadsheet.</dd>
         <dt>Your server or ours</dt>
         <dd>Keep the company account on the Public Server, or on a server you run yourself.</dd>
       </dl>
