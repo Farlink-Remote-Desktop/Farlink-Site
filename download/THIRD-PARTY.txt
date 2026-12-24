@@ -479,6 +479,8 @@ nohash-hasher 0.2.0 - Apache-2.0 OR MIT - Parity Technologies
     https://github.com/paritytech/nohash-hasher
 nom 8.0.0 - MIT - contact@geoffroycouprie.com
     https://github.com/rust-bakery/nom
+num-integer 0.1.47 - MIT OR Apache-2.0 - The Rust Project Developers
+    https://github.com/rust-num/num-integer
 num-traits 0.2.19 - MIT OR Apache-2.0 - The Rust Project Developers
     https://github.com/rust-num/num-traits
 num_enum 0.7.6 - BSD-3-Clause OR MIT OR Apache-2.0 - Daniel Wagner-Hall, Daniel Henry-Mantilla, Vincent Esche
@@ -553,6 +555,8 @@ once_cell 1.21.4 - MIT OR Apache-2.0 - Aleksey Kladov
     https://github.com/matklad/once_cell
 option-ext 0.2.0 - MPL-2.0 - Simon Ochsenreither
     https://github.com/soc/option-ext.git
+opus-rs 0.1.42 - BSD-3-Clause - jinti<shenjindi@fourz.cn>
+    https://github.com/restsend/opus-rs
 orbclient 0.3.55 - MIT - Jeremy Soller
     https://gitlab.redox-os.org/redox-os/orbclient
 ordered-float 5.5.1 - MIT - Jonathan Reem, Matt Brubeck
@@ -855,6 +859,8 @@ vello_common 0.2.0 - Apache-2.0 OR MIT
     https://github.com/linebender/vello
 vello_cpu 0.2.0 - Apache-2.0 OR MIT
     https://github.com/linebender/vello
+wasapi 0.28.0 - MIT - HEnquist
+    https://github.com/HEnquist/wasapi-rs
 wasi 0.11.1+wasi-snapshot-preview1 - Apache-2.0 WITH LLVM-exception OR Apache-2.0 OR MIT - The Cranelift Project Developers
     https://github.com/bytecodealliance/wasi
 wasm-bindgen 0.2.130 - MIT OR Apache-2.0 - The wasm-bindgen Developers
@@ -1967,6 +1973,7 @@ linux-raw-sys 0.9.4
 lock_api 0.4.14
 log 0.4.35
 mime 0.3.18
+num-integer 0.1.47
 num-traits 0.2.19
 once_cell 1.21.4
 ordered-stream 0.2.0
@@ -3753,6 +3760,7 @@ DEALINGS IN THE SOFTWARE.
 bitflags 1.3.2
 bitflags 2.13.2
 log 0.4.35
+num-integer 0.1.47
 num-traits 0.2.19
 ------------------------------------------------------------------------------
 Copyright (c) 2014 The Rust Project Developers
@@ -10770,6 +10778,56 @@ Exhibit B - "Incompatible With Secondary Licenses" Notice
   defined by the Mozilla Public License, v. 2.0.
 
 ==============================================================================
+opus-rs 0.1.42
+------------------------------------------------------------------------------
+Copyright 2026 restsend.com
+
+Copyright 2001-2023 Xiph.Org, Skype Limited, Octasic,
+                    Jean-Marc Valin, Timothy B. Terriberry,
+                    CSIRO, Gregory Maxwell, Mark Borgerding,
+                    Erik de Castro Lopo, Mozilla, Amazon
+
+Redistribution and use in source and binary forms, with or without
+modification, are permitted provided that the following conditions
+are met:
+
+- Redistributions of source code must retain the above copyright
+notice, this list of conditions and the following disclaimer.
+
+- Redistributions in binary form must reproduce the above copyright
+notice, this list of conditions and the following disclaimer in the
+documentation and/or other materials provided with the distribution.
+
+- Neither the name of Internet Society, IETF or IETF Trust, nor the
+names of specific contributors, may be used to endorse or promote
+products derived from this software without specific prior written
+permission.
+
+THIS SOFTWARE IS PROVIDED BY THE COPYRIGHT HOLDERS AND CONTRIBUTORS
+``AS IS'' AND ANY EXPRESS OR IMPLIED WARRANTIES, INCLUDING, BUT NOT
+LIMITED TO, THE IMPLIED WARRANTIES OF MERCHANTABILITY AND FITNESS FOR
+A PARTICULAR PURPOSE ARE DISCLAIMED. IN NO EVENT SHALL THE COPYRIGHT OWNER
+OR CONTRIBUTORS BE LIABLE FOR ANY DIRECT, INDIRECT, INCIDENTAL, SPECIAL,
+EXEMPLARY, OR CONSEQUENTIAL DAMAGES (INCLUDING, BUT NOT LIMITED TO,
+PROCUREMENT OF SUBSTITUTE GOODS OR SERVICES; LOSS OF USE, DATA, OR
+PROFITS; OR BUSINESS INTERRUPTION) HOWEVER CAUSED AND ON ANY THEORY OF
+LIABILITY, WHETHER IN CONTRACT, STRICT LIABILITY, OR TORT (INCLUDING
+NEGLIGENCE OR OTHERWISE) ARISING IN ANY WAY OUT OF THE USE OF THIS
+SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
+
+Opus is subject to the royalty-free patent licenses which are
+specified at:
+
+Xiph.Org Foundation:
+https://datatracker.ietf.org/ipr/1524/
+
+Microsoft Corporation:
+https://datatracker.ietf.org/ipr/1914/
+
+Broadcom Corporation:
+https://datatracker.ietf.org/ipr/1526/
+
+==============================================================================
 orbclient 0.3.55
 ------------------------------------------------------------------------------
 The MIT License (MIT)
@@ -14984,6 +15042,29 @@ CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION
 OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR
 IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER
 DEALINGS IN THE SOFTWARE.
+
+==============================================================================
+wasapi 0.28.0
+------------------------------------------------------------------------------
+Copyright (c) 2020 Henrik Enquist
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
 
 ==============================================================================
 wayland-backend 0.3.17
